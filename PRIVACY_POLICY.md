@@ -1,10 +1,10 @@
 # Privacy Policy — MOVA
 
-**Effective date:** September 12, 2026
+**Effective date:** December 26, 2026
 **App:** MOVA
 **Bundle ID:** `com.afkmobileengine.mova`
 
-MOVA is an offline mini-game collection developed for iOS. This Privacy Policy explains what information MOVA stores, how it is used, and how purchases are handled.
+MOVA is an offline mini-game collection developed for iOS. This Privacy Policy explains what information MOVA stores and how it is used.
 
 ## 1. Information We Collect
 
@@ -37,27 +37,14 @@ MOVA stores certain information locally on your device to provide and maintain a
 * Tutorial and onboarding status
 * Daily Challenge history
 * Achievement unlocks
-* A local cache of MOVA+ purchase entitlement information
 
 This information is stored locally on the device and is not transmitted to a MOVA-operated server.
 
 Deleting the MOVA app may remove locally stored app data. Data included in iOS backups may remain subject to the backup settings and policies controlled by the user and Apple.
 
-## 3. Purchases and Subscriptions
+## 3. Access to Features
 
-MOVA offers optional in-app purchases and subscriptions through Apple's App Store and StoreKit.
-
-Payments are processed by Apple. MOVA does not receive or store your payment card number, Apple ID password, or other payment credentials.
-
-MOVA may request purchase and entitlement information from Apple to determine whether a MOVA+ purchase or subscription is active and to restore purchases.
-
-Available MOVA+ products may include:
-
-* Monthly subscription
-* Yearly subscription
-* Lifetime purchase
-
-For information about how Apple processes purchase-related information, please refer to Apple's privacy documentation.
+All games, board styles and statistics are included in MOVA 1.0. The app does not process payments or request transaction history from Apple.
 
 ## 4. Advertising and Analytics
 
@@ -97,9 +84,7 @@ Because MOVA does not operate a server containing user personal information, the
 
 ## 9. Third-Party Services
 
-MOVA relies on Apple's App Store and StoreKit for in-app purchases and purchase entitlement verification.
-
-Apple may process information independently in connection with App Store, Apple ID, and payment services. Apple's handling of that information is governed by Apple's own policies.
+Apple may process information independently in connection with App Store downloads and Apple Account services. Apple's handling of that information is governed by Apple's own policies.
 
 MOVA version 1 does not integrate third-party advertising or analytics services.
 
